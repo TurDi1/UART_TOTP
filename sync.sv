@@ -6,7 +6,7 @@ module sync #(
     sync_out
 );
 input           clk;        // System clock input
-input           async_in;   // Input port for async sginal
+input           async_in;   // Input port for async signal
 output          sync_out;   // Output port with sync signal
 
 //==================================

@@ -8,10 +8,10 @@ module uart_rx (
 );
 input               resetn;    // System reset input (active LOW)
 input               clk;       // System clock input
-input               baud_tick;
+input               baud_tick; // 16x baud rate clock enable
 input               rx;        // Serial data input
 output [7:0]        data;      // Received data bus
-output              valid;     // Valid data flag
+output              valid;     // Valid flag - success reception
 
 //==================================
 //      WIRE'S, REG'S and etc

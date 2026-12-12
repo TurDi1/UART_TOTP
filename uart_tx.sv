@@ -9,10 +9,10 @@ module uart_tx (
 );
 input       resetn;     // System reset input (Axtive LOW)
 input       clk;        // System clock input
-input       baud_tick;  
+input       baud_tick;  // 16x baud rate clock enable
 output      tx;         // Serial data output
 input [7:0] data;       // Data bus for transmit
-input       valid;      // Valid signal input
+input       valid;      // Valid request signal input
 output      busy;       // Busy signal output
 
 //==================================
