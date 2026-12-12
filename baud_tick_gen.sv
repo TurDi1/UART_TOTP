@@ -5,10 +5,10 @@ module baud_tick_gen (
     baud_rate_sel,
     baud_tick_16x
 );
-input           resetn;
-input           clk;
-input  [3:0]    baud_rate_sel;
-output          baud_tick_16x;
+input           resetn;         // System reset input (Active LOW)
+input           clk;            // System clock input, 100 MHz
+input  [3:0]    baud_rate_sel;  // Input baud rate selector bus
+output          baud_tick_16x;  // Baud rate tick output for TX & RX modules
 
 // Baud rates
 // 4800, 9600, 19200, 38400, 57600

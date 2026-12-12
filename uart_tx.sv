@@ -7,13 +7,13 @@ module uart_tx (
   valid,
   busy
 );
-input       resetn;
-input       clk;
-input       baud_tick;
-output      tx;
-input [7:0] data;
-input       valid;
-output      busy;
+input       resetn;     // System reset input (Axtive LOW)
+input       clk;        // System clock input
+input       baud_tick;  
+output      tx;         // Serial data output
+input [7:0] data;       // Data bus for transmit
+input       valid;      // Valid signal input
+output      busy;       // Busy signal output
 
 //==================================
 //      WIRE'S, REG'S and etc

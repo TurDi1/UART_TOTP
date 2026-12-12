@@ -11,7 +11,7 @@ module uart_core (
     baud_rate_sel
 );
 input              resetn;        // System reset input (active LOW)
-input              clk;           // System clock input
+input              clk;           // System clock input, 100 MHz
 output             tx;            // UART TX output
 input              rx;            // UART RX input
 input   [7:0]      data_in;       // Input data bus to TX
